@@ -1,0 +1,72 @@
+@font-face{font-family:Roboto;src:url('assets/fonts/roboto-regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Roboto;src:url('assets/fonts/roboto-medium.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Roboto;src:url('assets/fonts/roboto-bold.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Tinos;src:url('assets/fonts/tinos-bold.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Noto Sans Devanagari';src:url('assets/fonts/noto-sans-devanagari.woff2') format('woff2');font-weight:400;font-display:swap}
+:root{font-family:Roboto,'Noto Sans Devanagari',sans-serif;color:#30241e;background:#e5dcd2;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-width:430px}
+button,input{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid #ae4d22;outline-offset:3px}
+button:active{filter:brightness(.95)}
+button:disabled{cursor:wait;opacity:.65}
+.page{position:relative;width:430px;min-height:860px;margin:0 auto;background:linear-gradient(#fdf1e7,#fff7f0);overflow:hidden}
+.site-header{height:78px;padding:4px 15px;display:flex;align-items:center;justify-content:space-between;background:#fcf7f1}
+.brand{display:flex;align-items:center;gap:8px;width:208px;height:42px}
+.brand>img{flex:none;display:block}
+.wordmark{width:158px;height:36px;display:flex;flex-direction:column;justify-content:center;gap:3px;overflow:hidden}
+.wordmark>strong{display:flex;align-items:center;height:20px;flex:none;font:700 14.5px Tinos,serif;letter-spacing:-.145px;color:#7d3c20}
+.tagline{display:flex;align-items:center;gap:6px;white-space:nowrap;height:13px;flex:none}
+.tagline span{font-size:7.2px;font-weight:500;letter-spacing:.864px;color:#a36b47}
+.tagline b{font-size:8.5px;letter-spacing:.085px;color:#a94b22}
+.languages{display:flex;align-items:center;justify-content:center;gap:2px;width:118px;height:28px;padding:2px 3px;border-radius:14px;background:#f4e7db}
+.languages button{height:24px;width:52px;flex:none;padding:0;border:0;border-radius:12px;background:transparent;color:#7e5138;font-size:10px;font-weight:500}
+.languages button:first-child{width:58px}
+.languages button[aria-pressed=true]{background:#b65022;color:#fff}
+.languages button[lang=hi]{font-family:'Noto Sans Devanagari',sans-serif;font-weight:400}
+.register-card{position:relative;margin:20px 0 0 15px;width:405px;height:704px;border:1px solid #e9c6aa;border-radius:20px;background:#fffbf7;box-shadow:0 7px 15px #ab6a3233;overflow:hidden}
+.card-intro{position:relative;height:153px}
+.hero-mark img{position:absolute;display:block}
+.hero-logo{left:168px;top:13px}
+.hero-phone{left:218.433px;top:21.725px}
+.hero-arc{left:165px;top:9px}
+h1{position:absolute;left:24px;top:60px;width:354px;margin:0;text-align:center;font:700 33px/1.2 Tinos,serif}
+.card-intro p{position:absolute;left:24px;top:100px;width:354px;margin:0;text-align:center;font-size:16.5px;line-height:1.2;color:#605248}
+.divider{position:absolute;left:20px;top:133px;width:363px;height:1px;background:linear-gradient(#edc2a1,#bb704a)}
+.fields{display:flex;flex-direction:column;gap:15px;margin-left:20px;width:364px}
+.field{height:67px;flex:none}
+.phone-field{margin-bottom:1px}
+.field label{display:flex;align-items:center;gap:11px;height:22px;font-size:17px;font-weight:700;line-height:1.2}
+.icon{width:23px;height:23px;display:flex;align-items:center;justify-content:center;flex:none}
+.icon img{display:block}
+.controls{display:flex;gap:8px;height:37px;margin-top:8px}
+input,.prefix{height:37px;border:1px solid #dec1ad;border-radius:7px;background:#fffcf9}
+input{width:100%;min-width:0;flex:1;padding:0 12px 0 14px;color:#30241e;font-size:16px;line-height:1.2}
+input::placeholder{color:#978d85;opacity:1}
+.prefix{display:flex;align-items:center;justify-content:center;flex:none;width:75px;font-size:16.5px}
+.primary{border:0;border-radius:7px;background:linear-gradient(#dc8542,#b34b1d);color:#fff;font-weight:700}
+.send-otp{height:37px;width:132px;flex:none;font-size:18px}
+.password-control{position:relative}
+.password-control input{padding-right:40px}
+.eye{position:absolute;right:6px;top:0;width:32px;height:37px;display:flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;border-radius:7px}
+.eye img{display:block}
+.actions{display:flex;flex-direction:column;gap:12px;width:367px;margin:23px 0 0 18px}
+.actions button{width:367px;height:46px;font-size:23px;font-weight:700;line-height:1.2}
+.download{border:1.3px solid #ae4d22;border-radius:7px;background:transparent;color:#ae4d22}
+.bottom-wave{position:absolute;left:0;top:818px;display:block;pointer-events:none}
+footer{position:relative;margin:22px 40px 0;width:350px;text-align:center;font:700 15px/1.2 Tinos,serif}
+dialog{width:360px;max-width:calc(100vw - 32px);padding:24px;border:1px solid #e9c6aa;border-radius:18px;background:#fffbf7;color:#30241e;box-shadow:0 7px 25px #ab6a3233}
+dialog::backdrop{background:#30241e66}
+dialog h2{margin:0 0 12px;font:700 25px Tinos,serif}
+dialog p{margin:0 0 20px;font-size:16px;line-height:1.5;color:#605248}
+dialog button{width:100%;height:42px}
+html[lang=hi] h1{font-family:'Noto Sans Devanagari',sans-serif;font-size:26px;top:64px}
+html[lang=hi] .card-intro p{font-size:15px}
+.success-card{height:auto;min-height:380px;text-align:center;padding:40px 24px}
+.success-card .success-logo{display:block;margin:0 auto 24px}
+.success-card h1{position:static;width:auto;font-size:30px}
+.success-card>p{margin:16px 0 28px;color:#605248;font-size:16px;line-height:1.5}
+.success-card .success-actions{display:grid;gap:12px}
+.success-actions button{height:46px;font-size:20px;font-weight:700}
+.success-card~footer{margin-top:40px}

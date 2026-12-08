@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="37" height="32" viewBox="0 0 37 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Hero / Official copper logo" clip-path="url(#clip0_0_142)">
+<path id="Vector" d="M0 0.0229492H21.7647C29.7451 0.0229492 34.098 3.32854 34.098 8.28694C34.098 12.6944 30.4706 14.8981 26.1176 16C32.6471 16.5509 37 19.3056 37 23.713C37 29.7733 30.4706 31.977 21.7647 31.977H0L5.80392 28.6714V3.87948L0 0.0229492ZM12.3333 3.87948V13.7963H21.0392C26.8431 13.7963 29.7451 12.1435 29.7451 8.83787C29.7451 5.53227 26.8431 3.87948 21.0392 3.87948H12.3333ZM12.3333 18.2037V28.1205H21.7647C28.2941 28.1205 31.9216 26.4677 31.9216 23.1621C31.9216 19.8565 28.2941 18.2037 21.7647 18.2037H12.3333Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_linear_0_142)"/>
+<path id="Vector_2" d="M0 0.0229492L7.2549 2.77761V12.1435L13.0588 16L7.2549 19.8565V28.1205L0 31.977L5.80392 27.5696V19.8565L10.8824 16L5.80392 12.1435V3.87948L0 0.0229492Z" fill="url(#paint1_linear_0_142)"/>
+<path id="Vector_3" opacity="0.8" d="M10.8823 3.87938H13.0588V13.7962H10.8823V3.87938ZM10.8823 18.2036H13.0588V28.1204H10.8823V18.2036Z" fill="#FFE2C6"/>
+<path id="Vector_4" d="M2.17647 30.8752H22.4902C28.2941 30.8752 32.6471 28.6715 34.8235 25.9168C32.6471 30.3243 27.5686 31.9771 21.7647 31.9771H0L2.17647 30.8752Z" fill="url(#paint2_linear_0_142)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_142" x1="0" y1="0.0229492" x2="31.6137" y2="36.6288" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFD2A6"/>
+<stop offset="0.46" stop-color="#BF602F"/>
+<stop offset="1" stop-color="#713319"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_142" x1="0" y1="0.0229492" x2="13.0588" y2="0.0229492" gradientUnits="userSpaceOnUse">
+<stop stop-color="#984923"/>
+<stop offset="0.5" stop-color="#F6C092"/>
+<stop offset="1" stop-color="#BD6F44"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_142" x1="0" y1="25.9168" x2="34.8235" y2="25.9168" gradientUnits="userSpaceOnUse">
+<stop stop-color="#984923"/>
+<stop offset="0.5" stop-color="#F6C092"/>
+<stop offset="1" stop-color="#BD6F44"/>
+</linearGradient>
+<clipPath id="clip0_0_142">
+<rect width="37" height="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>
